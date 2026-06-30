@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Database
+database.db
+database.db-journal
+
+# Project Zip (generated archive)
+project.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.idea/
+.vscode/
+
+# Portable Git
+mingit/
